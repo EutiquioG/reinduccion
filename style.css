@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    height: 200hv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.carta {
+    background: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.carta:hover {
+    transform: scale(1.05);
+}
+
+/* Título */
+.carta h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Texto */
+.carta p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Botón */
+.carta button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Hover botón */
+.carta button:hover {
+    background: #764ba2;
+}
